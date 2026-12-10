@@ -504,3 +504,36 @@ body{
         height: 35px;
     }
 }
+
+
+
+/* Navbar */
+.nav-link {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 12px;
+    transition: 0.3s ease;
+}
+
+/* Saat menu aktif */
+.nav-link.active {
+    color: #efbd87 !important;
+    font-weight: 700;
+}
+
+/* Saat mouse diarahkan ke menu */
+.nav-link:hover {
+    color: #efbd87;
+}
+
+/* Navbar brand */
+.navbar-brand {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar-brand:hover {
+    color: #efbd87;
+}
