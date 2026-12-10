@@ -12,6 +12,12 @@
       <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
+    <!-- Swiper CSS -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+/>
+
         <!-- style.css  -->
     <link rel="stylesheet" href="style.css">
   </head>
@@ -105,9 +111,133 @@
                 <span>➜</span>
             </a>
 
+            
+
         </div>
 
     </section>
+
+
+<!-- SECTION KOLEKSI PROPERTI -->
+<section class="property-section">
+
+    <div class="property-container">
+
+        <div class="property-intro">
+            <span class="property-eyebrow">Koleksi Properti</span>
+            <h2>Temukan hunian yang terasa seperti rumah</h2>
+            <p>
+                Pilihan rumah dan vila di lokasi strategis,
+                sesuai kebutuhan dan gaya hidup Anda.
+            </p>
+        </div>
+
+        <!-- SWIPER -->
+        <div class="swiper propertySwiper">
+
+            <div class="swiper-wrapper">
+
+                <!-- PROPERTI 1 -->
+                <div class="swiper-slide">
+                    <article class="property-card">
+                        <div class="card-image-wrap">
+                            <img src="asset/property-1.jpg"
+                                 alt="Vila Samudra">
+                            <span class="badge">Unggulan</span>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="location">
+                                Pantai Indah Kapuk, Jakarta Utara
+                            </p>
+
+                            <h3>Vila Samudra</h3>
+
+                            <div class="specs">
+                                <span>4 kamar tidur</span>
+                                <span>2 kamar mandi</span>
+                            </div>
+
+                            <div class="price-row">
+                                <span>Harga properti</span>
+                                <strong>Rp 8,5 M</strong>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PROPERTI 2 -->
+                <div class="swiper-slide">
+                    <article class="property-card">
+                        <div class="card-image-wrap">
+                            <img src="asset/property-5.jpg"
+                                 alt="Rumah Setiabudi">
+                            <span class="badge">Populer</span>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="location">
+                                Setiabudi, Bandung
+                            </p>
+
+                            <h3>Rumah Setiabudi</h3>
+
+                            <div class="specs">
+                                <span>3 kamar tidur</span>
+                                <span>2 kamar mandi</span>
+                            </div>
+
+                            <div class="price-row">
+                                <span>Harga properti</span>
+                                <strong>Rp 4,2 M</strong>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PROPERTI 3 -->
+                <div class="swiper-slide">
+                    <article class="property-card">
+                        <div class="card-image-wrap">
+                            <img src="asset/property-3.jpg"
+                                 alt="Vila Cemara">
+                            <span class="badge">Terverifikasi</span>
+                        </div>
+
+                        <div class="card-content">
+                            <p class="location">
+                                Canggu, Kabupaten Badung, Bali
+                            </p>
+
+                            <h3>Vila Cemara</h3>
+
+                            <div class="specs">
+                                <span>3 kamar tidur</span>
+                                <span>1 kamar mandi</span>
+                            </div>
+
+                            <div class="price-row">
+                                <span>Harga properti</span>
+                                <strong>Rp 3,75 M</strong>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+
+            <!-- TOMBOL SLIDER -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <!-- TITIK SLIDER -->
+            <div class="swiper-pagination"></div>
+
+        </div>
+
+    </div>
+
+</section>
 
     
 <section class="col-section" id="kontak">
@@ -222,6 +352,53 @@
 
     </div>
 </footer>
+
+
+
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+<script>
+    const propertySwiper = new Swiper(".propertySwiper", {
+
+        slidesPerView: 1.1,
+        spaceBetween: 20,
+
+        loop: false,
+
+        grabCursor: true,
+
+        navigation: {
+            nextEl: ".propertySwiper .swiper-button-next",
+            prevEl: ".propertySwiper .swiper-button-prev",
+        },
+
+        pagination: {
+            el: ".propertySwiper .swiper-pagination",
+            clickable: true,
+        },
+
+        breakpoints: {
+
+            576: {
+                slidesPerView: 1.5,
+                spaceBetween: 20,
+            },
+
+            768: {
+                slidesPerView: 2,
+                spaceBetween: 24,
+            },
+
+            1024: {
+                slidesPerView: 2.5,
+                spaceBetween: 24,
+            }
+
+        }
+
+    });
+</script>
 
 
   </body>
